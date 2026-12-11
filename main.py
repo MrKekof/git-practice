@@ -1,4 +1,5 @@
-﻿def greet(name):
+﻿# Main entry point for git-practice
+def greet(name):
     return f'Hello, {name}!'
 
 print('Hello, team')
